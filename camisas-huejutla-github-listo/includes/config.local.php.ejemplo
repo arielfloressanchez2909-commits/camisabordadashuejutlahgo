@@ -1,0 +1,15 @@
+<?php
+// COPIA este archivo como includes/config.local.php en el SERVIDOR (no en GitHub) y llena tus datos.
+define('DB_HOST', 'sqlXXX.infinityfree.com');       // Panel InfinityFree > MySQL Databases
+define('DB_NAME', 'if0_XXXXXXXX_camisas');
+define('DB_USER', 'if0_XXXXXXXX');
+define('DB_PASS', 'tu-contraseña-mysql');
+define('SITE_URL', 'https://tusitio.infinityfreeapp.com');   // sin / al final
+define('BASE_PATH', '');                                      // vacío porque el sitio está en la raíz de htdocs
+define('CORREO_TIENDA', 'tienda@tusitio.infinityfreeapp.com');
+define('GA_ID', 'G-XXXXXXXXXX');                               // Google Analytics 4
+define('GSC_VERIFICACION', 'CODIGO_DE_SEARCH_CONSOLE');        // solo el valor de content="..."
+define('URL_FACEBOOK', 'https://www.facebook.com/tu-pagina');
+define('URL_INSTAGRAM', 'https://www.instagram.com/tu-cuenta');
+define('URL_VIDEOCONFERENCIA', 'https://meet.google.com/xxx-xxxx-xxx');
+define('WHATSAPP', '52771XXXXXXX');                            // con lada país, sin +
